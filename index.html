@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Strength Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Password Strength Analyzer</h1>
+    <p class="intro">Check how strong a password is. Your password is checked locally in this browser.</p>
+
+    <label for="password">Enter your password</label>
+    <div class="password-row">
+      <input id="password" type="password" placeholder="Type a password">
+      <button id="toggle" type="button" class="secondary">Show</button>
+    </div>
+
+    <div class="meter" aria-label="Password strength">
+      <div id="meterFill"></div>
+    </div>
+    <p id="strengthText" aria-live="polite">Strength: Not checked</p>
+
+    <h2>Security checklist</h2>
+    <ul class="checks">
+      <li id="length">At least 12 characters</li>
+      <li id="upper">Contains an uppercase letter (A–Z)</li>
+      <li id="lower">Contains a lowercase letter (a–z)</li>
+      <li id="number">Contains a number (0–9)</li>
+      <li id="symbol">Contains a special character</li>
+      <li id="unique">Does not contain a very common password</li>
+    </ul>
+
+    <p id="suggestion" class="suggestion">Enter a password to see suggestions.</p>
+    <p class="note">Tip: Use a long, unique passphrase. Never reuse passwords between websites.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
